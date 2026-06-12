@@ -1,0 +1,9 @@
+2026-06-12 17:00:04,700 - INFO - Job Started
+2026-06-12 17:00:04,701 - INFO - Config Loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-06-12 17:00:04,836 - INFO - Rows Loaded: 10000
+2026-06-12 17:00:04,884 - INFO - Rolling Mean Computed
+2026-06-12 17:00:04,887 - INFO - Signal Generated
+2026-06-12 17:00:04,899 - INFO - Signal Rate: 0.4989
+2026-06-12 17:00:04,901 - INFO - Rows Processed: 10000
+2026-06-12 17:00:04,903 - INFO - metrics.json created
+2026-06-12 17:00:04,903 - INFO - Job Completed Successfully
